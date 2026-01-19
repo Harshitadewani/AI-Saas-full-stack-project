@@ -54,9 +54,9 @@ const Footer = () => {
         </div>
       </div>
       <p className="pt-4 text-center text-xs md:text-sm pb-5">
-        Copyright 2025 ©{" "}
-        <a target="_blank" href="https://elyse502.github.io/Elysee-Portfolio">
-          ElyséeDev
+        Copyright 2026 ©{" "}
+        <a target="_blank" href="https://harshi-portfolio-opal.vercel.app/">
+          Harshita Dewani
         </a>
         . All Right Reserved.
       </p>
